@@ -1,14 +1,14 @@
 //***************************************************************
 //
-//  Developer:    Instructor
+//  Developer:    David Mehoves
 //
-//  Project #:    N/A
+//  Project #:    3
 //
-//  File Name:    WordCount.java
+//  File Name:    Project3.java
 //
 //  Course:       COSC-3365 - Distributed Databases Using Hadoop 
 //
-//  Due Date:     N/A
+//  Due Date:     02/28/2026
 //
 //  Instructor:   Prof. Fred Kumi 
 //
@@ -33,7 +33,7 @@ import org.apache.hadoop.mapreduce.lib.output.FileOutputFormat;
 import org.apache.hadoop.util.Tool;
 import org.apache.hadoop.util.ToolRunner;
 
-public class WordCount extends Configured implements Tool
+public class Project3 extends Configured implements Tool
 {
 	//***************************************************************
     //
@@ -48,7 +48,7 @@ public class WordCount extends Configured implements Tool
     //**************************************************************
     public static void main(String[] args) throws Exception
 	{
-    	WordCount driverObject = new WordCount();
+    	Project3 driverObject = new Project3();
     	int exitCode = ToolRunner.run(driverObject, args);
     	System.exit(exitCode);
     	
@@ -76,7 +76,7 @@ public class WordCount extends Configured implements Tool
         job.setJobName("WordCount");
         
         // The name of driver class
-        job.setJarByClass(WordCount.class);
+        job.setJarByClass(Project3.class);
 
         // Set Reducer Output Key and Value Class
         job.setOutputKeyClass(Text.class);
